@@ -13,9 +13,14 @@
   <meta property="og:title" content="百发轰轰乐 - 65KB秒开 3D 旋转糖果大炮解压消除微信小游戏" />
   <meta property="og:description" content="360° 旋转 3D 糖果立体雕塑，五门大炮抛物线齐射剥皮爆破！15 座创意图鉴关卡，打开微信搜一搜【百发轰轰乐】免下载秒开体验。" />
   <meta property="og:url" content="https://dd16395190.github.io/" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://dd16395190.github.io/assets/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="《百发轰轰乐》微信小游戏 3D 旋转糖果大炮解压消除实机画面" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="百发轰轰乐 - 3D 旋转大炮解压消除微信小游戏官网" />
   <meta name="twitter:description" content="自研原生 WebGL 1.0 3D 消除小游戏，压缩包小于 65KB 秒开不卡顿，15 个立体糖果雕塑关卡等你挑战。" />
+  <meta name="twitter:image" content="https://dd16395190.github.io/assets/og-cover.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,6 +28,12 @@
     "name": "百发轰轰乐",
     "alternateName": ["百发轰轰乐微信小游戏", "百发轰轰乐3D消除"],
     "url": "https://dd16395190.github.io/",
+    "image": "https://dd16395190.github.io/assets/og-cover.jpg",
+    "screenshot": [
+      "https://dd16395190.github.io/assets/shot-menu.jpg",
+      "https://dd16395190.github.io/assets/shot-dino-battle.jpg",
+      "https://dd16395190.github.io/assets/shot-crown-battle.jpg"
+    ],
     "description": "《百发轰轰乐》是一款 3D 旋转体素射击消除微信小游戏。玩家通过 360° 观察糖果立体雕塑外露颜色，策略派发对应颜色的五门大炮抛物线齐射剥壳，巧控 4 格待命卡槽并触发狂热连击与 3×3×3 爆破，通关点亮全 15 座 3D 雕塑图鉴。",
     "genre": ["休闲", "消除", "益智", "3D射击消除"],
     "gamePlatform": ["WeChat Mini Game", "TapTap"],
@@ -162,6 +173,18 @@
       border-left: 4px solid var(--gold); color: #ffffff;
     }
     .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .shot-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 12px; text-align: center;
+    }
+    .shot-card img {
+      width: 100%; height: auto; display: block; border-radius: 12px;
+      border: 1px solid rgba(255, 212, 59, 0.35); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+    .shot-card figcaption { margin-top: 10px; font-size: 13.5px; color: var(--muted); }
+    .shot-card strong { color: var(--gold); display: block; margin-bottom: 2px; font-size: 14.5px; }
+    @media (max-width: 720px) { .gallery-grid { grid-template-columns: 1fr; max-width: 340px; margin: 0 auto; } }
     .card {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
     }
@@ -219,6 +242,24 @@
           <a class="btn btn-primary" href="./baifa-honghongle/guide/">查看全 15 关攻略与防爆槽技巧</a>
           <a class="btn btn-wx" href="https://www.taptap.cn/app/1148100" target="_blank" rel="noopener">前往 TapTap 官方社区</a>
           <a class="btn btn-ghost" href="./baifa-honghongle/">查看用户隐私保护政策</a>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <h2>3D 实机画面预览（原生 WebGL 实时渲染）</h2>
+        <div class="gallery-grid">
+          <figure class="shot-card" style="margin:0;">
+            <img src="./assets/shot-menu.jpg" alt="《百发轰轰乐》微信小游戏主菜单与3D糖果雕塑图鉴收藏馆实机截图" width="390" height="844" loading="lazy" />
+            <figcaption><strong>15 座 3D 雕塑图鉴馆</strong>过关即解锁，无剧透盲盒悬念</figcaption>
+          </figure>
+          <figure class="shot-card" style="margin:0;">
+            <img src="./assets/shot-dino-battle.jpg" alt="《百发轰轰乐》第2关3D像素恐龙五门糖果大炮齐射消除实机截图" width="390" height="844" loading="lazy" />
+            <figcaption><strong>第 2 关「像素恐龙」齐射</strong>五门 Q 版大炮抛物线连发剥皮</figcaption>
+          </figure>
+          <figure class="shot-card" style="margin:0;">
+            <img src="./assets/shot-crown-battle.jpg" alt="《百发轰轰乐》第15关终极王者宝石皇冠3D重甲爆破实机截图" width="390" height="844" loading="lazy" />
+            <figcaption><strong>第 15 关「终极宝石皇冠」</strong>12 色高密度金银重甲狂热爆破</figcaption>
+          </figure>
         </div>
       </section>
 
